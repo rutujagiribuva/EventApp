@@ -5,20 +5,8 @@ import Gallery from "./components/Gallery";
 import Register from "./components/Register";  
 import Footer from "./components/Footer";
 
-function App() {  
-  return (
-    <div>
-      <Navbar />
-      <Hero />
-      <Events />
-      <Gallery />  
-      <Register />
-      <Footer />
-    </div>
-  );
-}
-  
-function App() {
+
+  function App() {
 
   const events = [
     {
