@@ -33,18 +33,7 @@ import Footer from "./components/Footer";
     <div>
 
       {/* Navbar */}
-      <nav className="bg-black text-white p-4">
-        <div className="max-w-6xl mx-auto flex justify-between">      
-          <h1 className="text-2xl font-bold">Eventify</h1>
-
-          <ul className="flex gap-6">
-            <li>Home</li>
-            <li>Events</li>
-            <li>Gallery</li>
-            <li>Contact</li>
-          </ul>
-        </div>
-      </nav>
+     <Navbar/>
 
       {/* Hero */}
       <section className="h-screen bg-[url('https://images.unsplash.com/photo-1511578314322-379afb476865')] bg-cover bg-center flex items-center justify-center">
